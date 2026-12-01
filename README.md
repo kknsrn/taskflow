@@ -90,8 +90,8 @@ npm test            # server (Jest + Supertest, in-memory MongoDB) and client (V
 ## Deploy (Render + MongoDB Atlas)
 
 1. Create a free MongoDB Atlas cluster, a database user, and allow access from `0.0.0.0/0`.
-2. On Render choose **New → Blueprint** and pick this repo (`render.yaml` is included).
-3. Set `MONGO_URI` when prompted (`JWT_SECRET` is generated automatically).
+2. On Render create an Environment Group named `mern-db` with your `MONGO_URI`.
+3. Choose **New → Blueprint** and pick this repo (`render.yaml` is included) (`JWT_SECRET` is generated automatically).
 
 ## Author
 
