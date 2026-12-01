@@ -4,7 +4,7 @@ A MERN Kanban project-management app with drag-and-drop tasks, team boards, comm
 
 ![CI](https://github.com/kknsrn/taskflow/actions/workflows/ci.yml/badge.svg)
 
-**🔗 Live demo:** _coming soon_  
+**🔗 Live demo:** https://taskflow-v81f.onrender.com  
 **📦 Repo:** https://github.com/kknsrn/taskflow
 
 > Hosted on a free tier — the first request after a while can take ~30–50 s while the server wakes up.
